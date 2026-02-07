@@ -53,6 +53,7 @@ Edit the following files to customize your portfolio:
 ## Deployment
 
 You can deploy this to:
+
 - Netlify
 - Vercel
 - GitHub Pages
